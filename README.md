@@ -140,6 +140,30 @@ An interactive wishlist application featuring payment integration, contribution 
 [View Repository](https://github.com/chiamaka-pixel/birthday-wishlist) |
 [Live Website](https://juliasbirthday.vercel.app)
 
+
+
+### Kora & Thread — Fashion E-Commerce Platform
+
+A fashion e-commerce web application designed to provide
+a modern online shopping experience for clothing and
+fashion products.
+
+The project focuses on combining an attractive storefront
+with backend functionality to support online retail
+and product management.
+
+**Technical Stack**
+- Frontend: React
+- Backend: Python, Django
+
+**Project Focus**
+- E-commerce architecture
+- Product management
+- Responsive storefront design
+- Frontend and backend integration
+- Online shopping experience
+
+
 ## Currently Exploring
 
 - System design and software architecture
